@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Planejador de Meta</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Planejador de Meta de Faturamento</h2>
+        <form id="formulario">
+
+            <label>Nome da empresa</label>
+            <input type="text" id="empresa" placeholder="Digite o nome da empresa" required>
+
+            <label>Faturamento Atual (R$)</label>
+            <input type="number" id="faturamentoAtual" required>
+
+            <label>Meta de Faturamento (R$)</label>
+            <input type="number" id="metaFaturamento" required>
+
+            <button type="submit">Verificar meta</button>
+        </form>
+        <div id="mensagem"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
